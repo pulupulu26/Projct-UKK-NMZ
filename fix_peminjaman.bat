@@ -1,0 +1,6 @@
+@echo off
+echo Running fix_peminjaman.php...
+"C:\xampp\php\php.exe" fix_peminjaman.php
+echo.
+echo Press any key to exit...
+pause > nul
